@@ -1,1 +1,1 @@
-Welcome to the StockExcanger wiki!
+Welcome to the StockExcanger wiki !
